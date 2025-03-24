@@ -8,3 +8,4 @@
 * [Vagrant Ubuntu install](https://gist.github.com/PaulNeumann/81f299a7980f0b74cec9c5cc0508172b)
 * [Install Talos in KVM](https://www.talos.dev/v1.9/talos-guides/install/virtualized-platforms/vagrant-libvirt/)
 * [Setup Talos Kubernetes cluster](https://mirceanton.com/posts/2023-11-28-the-best-os-for-kubernetes/)
+* [Create KVM disk pool](https://serverfault.com/questions/840519/how-to-change-the-default-storage-pool-from-libvirt/840520#840520)
