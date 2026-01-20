@@ -4,6 +4,7 @@
 
 ## Tools
 * [Superputty](https://github.com/jimradford/superputty)
+* [UUI](https://pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/)
 
 ## Links
 * [Rocky 8 KS example](https://git.resf.org/sig_core/kickstarts/src/branch/r8/Rocky-8-GenericCloud-Base.ks)
